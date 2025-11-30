@@ -1,0 +1,10 @@
+# Entorno virtual de Python
+venv/
+__pycache__/
+
+# Archivos de configuración de IDEs
+.vscode/
+.idea/
+
+# Archivos de sistema operativo
+.DS_Store
